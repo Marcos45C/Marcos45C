@@ -62,7 +62,6 @@ Mi objetivo es seguir creciendo profesionalmente, participar en proyectos reales
 ### 🖥️ Desarrollo de escritorio y sistemas
 
 ![Avalonia](https://img.shields.io/badge/Avalonia-8A2BE2?style=for-the-badge&logo=dotnet&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
