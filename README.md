@@ -169,7 +169,7 @@ Proyecto de integración de hardware y software para realizar mediciones de conc
 
 ### 🖨️ Catálogo de diseños e impresión 3D
 
-<sub>Estado: Proyecto web desarrollado y sujeto a mejoras.</sub>
+<sub>Estado: Publicao https://catalogo-3d.blonda3d.workers.dev/</sub>
 
 Sitio web estático orientado a presentar diseños, modelos y productos relacionados con impresión 3D.
 
